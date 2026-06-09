@@ -1,4 +1,4 @@
-<p align="center">
+[<p align="center">
   <img src="https://github.com/muhammad-afaq-star/muhammad-afaq-star/blob/main/ok.png" alt="logo" width="120"/>
 </p>
 
@@ -73,3 +73,4 @@
   <img src="https://github-readme-stats.vercel.app/api?username=muhammad-afaq-star&show_icons=true&locale=en&theme=dark" alt="GitHub Stats" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=muhammad-afaq-star&theme=dark" alt="GitHub Streak" />
 </p>
+](https://gifer.com/en/5TMy)
